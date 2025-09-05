@@ -1,0 +1,103 @@
+:root {
+  --bs-primary: #0d6dfd9d; /* Sky Blue */
+  --bs-secondary: #6c757d; /* Neutral Gray */
+  --bs-success: #198754; /* Emerald Green */
+  --bs-warning: #ffc107; /* Amber Yellow */
+  --bs-danger: #dc3545; /* Crimson Red */
+}
+
+.pagination .page-item .page-link {
+  border-radius: 50% !important;
+  margin: 0 0.25rem;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--bs-primary);
+  border: 1px solid var(--bs-primary);
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.pagination .page-item .page-link:hover {
+  background-color: var(--bs-primary);
+  color: #fff;
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pagination .page-item.active .page-link {
+  background-color: var(--bs-primary);
+  color: #fff;
+  border-color: var(--bs-primary);
+}
+
+.pagination .page-item.disabled .page-link {
+  color: var(--bs-secondary);
+  border-color: var(--bs-secondary);
+  cursor: not-allowed;
+  background-color: #f8f9fa;
+}
+
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+}
+.btn-success {
+  background-color: var(--bs-success);
+  border-color: var(--bs-success);
+}
+.badge-success {
+  background-color: var(--bs-success);
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 15px;
+  padding: 2rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.accordion-button::after {
+  transition: transform 0.3s;
+}
+.accordion-button.collapsed::after {
+  transform: rotate(-45deg);
+}
+
+.table-success {
+  background-color: #d4edda;
+}
+.table-warning {
+  background-color: #fff3cd;
+}
+.table-danger {
+  background-color: #f8d7da;
+}
+
+footer a {
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: var(--bs-primary);
+}
+
+footer p,
+footer li,
+footer small {
+  color: var(--bs-secondary);
+}
+
+footer hr {
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
