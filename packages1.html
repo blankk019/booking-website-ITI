@@ -3,11 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
     <link rel="stylesheet" href="./css/bootstrap.min.css" />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
     <link rel="stylesheet" href="./css/custom-style.css" />
+    <script defer src="./js/bootstrap.bundle.min.js"></script>
+    <script defer src="./js/custom-script.js"></script>
     <title>Flight Packages - Page 1</title>
   </head>
   <body>
@@ -30,7 +35,7 @@
               <a class="nav-link" href="./packages1.html">Packages</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#faqAccordion">FAQs</a>
+              <a class="nav-link" href="index.html#faqAccordion">FAQs</a>
             </li>
           </ul>
         </div>
@@ -48,43 +53,110 @@
 
     <!-- Packages Section -->
     <section class="py-5">
+      <!-- Booking Modal -->
+      <div class="modal fade" id="mymodal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title">Book Your Flight</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+              <form>
+                <div class="form-floating mb-3">
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    placeholder="Enter your email"
+                    required />
+                  <label for="email">Email address</label>
+                </div>
+
+                <div class="form-floating mb-3">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="name"
+                    placeholder="Enter your full name"
+                    required />
+                  <label for="name">Full Name</label>
+                </div>
+
+                <div class="form-floating mb-3">
+                  <input type="date" class="form-control" id="travelDate" required />
+                  <label for="travelDate">Travel Date</label>
+                </div>
+              </form>
+            </div>
+
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+              <button type="button" class="btn btn-primary">BOOK</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <div class="container">
         <h2 class="fw-bold mb-4 text-center">Flight Packages</h2>
         <div class="row g-4">
           <!-- Card 1 -->
           <div class="col-12 col-md-6 col-lg-4">
-            <div class="card h-100 shadow-sm">
-              <img src="./images/luggage-package.jpg" class="card-img-top" alt="More Luggage" />
+            <div class="card h-100 shadow-sm overflow-hidden">
+              <img
+                src="./images/marissa-grootes-TVllFyGaLEA-unsplash.jpg"
+                class="card-img-top img-fill-frame"
+                alt="More Luggage" />
               <div class="card-body">
                 <h5 class="card-title text-primary">Extra Luggage Package</h5>
                 <p class="card-text">
                   Carry more bags without any extra fees. Ideal for travelers with extra baggage.
                 </p>
                 <p class="fw-bold">Price: $150</p>
-                <a href="#" class="btn btn-primary w-100">Book Now</a>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-4 w-50 w-md-25"
+                  data-bs-toggle="modal"
+                  data-bs-target="#mymodal">
+                  BOOK NOW
+                </button>
               </div>
             </div>
           </div>
 
           <!-- Card 2 -->
           <div class="col-12 col-md-6 col-lg-4">
-            <div class="card h-100 shadow-sm">
-              <img src="./images/first-class-package.jpg" class="card-img-top" alt="First Class" />
+            <div class="card h-100 shadow-sm overflow-hidden">
+              <img
+                src="./images/frugal-flyer-_tySgOJ4l4U-unsplash.jpg"
+                class="card-img-top img-fill-frame"
+                alt="First Class" />
               <div class="card-body">
                 <h5 class="card-title text-success">First Class Luxury</h5>
                 <p class="card-text">
                   Experience premium comfort, private cabins, and gourmet meals on your flight.
                 </p>
                 <p class="fw-bold">Price: $800</p>
-                <a href="#" class="btn btn-success w-100">Book Now</a>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-4 w-50 w-md-25"
+                  data-bs-toggle="modal"
+                  data-bs-target="#mymodal">
+                  BOOK NOW
+                </button>
               </div>
             </div>
           </div>
 
           <!-- Card 3 -->
           <div class="col-12 col-md-6 col-lg-4">
-            <div class="card h-100 shadow-sm">
-              <img src="./images/lounge-pass-package.jpg" class="card-img-top" alt="Lounge Pass" />
+            <div class="card h-100 shadow-sm overflow-hidden">
+              <img
+                src="./images/coen-staal-xrb1Y7As0pU-unsplash.jpg"
+                class="card-img-top img-fill-frame"
+                alt="Lounge Pass" />
               <div class="card-body">
                 <h5 class="card-title text-warning">Airport Lounge Yearly Pass</h5>
                 <p class="card-text">
@@ -92,7 +164,13 @@
                   flights.
                 </p>
                 <p class="fw-bold">Price: $400</p>
-                <a href="#" class="btn btn-warning w-100">Book Now</a>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-4 w-50 w-md-25"
+                  data-bs-toggle="modal"
+                  data-bs-target="#mymodal">
+                  BOOK NOW
+                </button>
               </div>
             </div>
           </div>
